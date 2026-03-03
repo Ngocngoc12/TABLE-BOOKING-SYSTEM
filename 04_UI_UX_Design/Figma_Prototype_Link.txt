@@ -1,0 +1,15 @@
+DỰ ÁN: HỆ THỐNG ĐẶT BÀN NHÀ HÀNG (TABLE BOOKING SYSTEM)
+------------------------------------------------------
+Phần: Thiết kế giao diện & Prototype
+
+1. Link truy cập (Bản chạy thử):
+https://www.figma.com/design/LiPg5OCV5ZGKQRwPvnBO7L/Table-Booking-System?node-id=2-32&t=oODIKKCU5MlzLvRR-1
+2. Hướng dẫn xem:
+- Nhấn vào link để mở bản Prototype trên trình duyệt.
+- Nhấn phím "R" để quay lại màn hình đầu tiên nếu cần.
+- Các vùng có thể tương tác (Clickable) sẽ hiện khung xanh khi bạn bấm vào vùng trống.
+
+3. Các luồng chính có :
+- Luồng 1: Nhập thông tin tìm kiếm bàn.
+- Luồng 2: Chọn bàn trống trên sơ đồ nhà hàng.
+- Luồng 3: Xác nhận thông tin và nhận thông báo thành công.

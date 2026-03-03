@@ -1,0 +1,11 @@
+Field,Details
+UC Name,Table Booking
+Primary Actor,Customer
+Trigger,"Clicks ""Book Now"""
+Pre-Condition,Logged in
+Post-Condition,Table Reserved
+PF Step 1,Enter Date/Time -> System validates
+PF Step 2,Choose Table -> Displays summary
+PF Step 3,Confirm -> Save & Notify
+AF 1,No table available -> Suggest slots
+EF 1,System timeout -> Display error
